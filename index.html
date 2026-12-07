@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,32 +8,121 @@
   <link rel="icon" type="image/x-icon" href="enlargement.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=Inter:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="index.css">
 </head>
+
 <body>
-  <div id="boot"><pre id="bt"></pre></div>
+  <div id="boot">
+    <pre id="bt"></pre>
+  </div>
   <div class="aurora"><i></i><i></i><i></i></div>
   <div class="grid"></div>
   <div id="bar"></div>
 
   <nav id="nav">
-    <b>venkata@lohith:~$</b>
-    <a href="#home" class="on">Home</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
+    <a class="term-brand" href="#home" aria-label="Venkata Lohith Home">
+      <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <b>venkata@lohith:~$</b>
+    </a>
+    <a class="nav-link on" href="#home">Home</a>
+    <a class="nav-link" href="#about">About</a>
+    <a class="nav-link" href="#education">Education</a>
+    <a class="nav-link" href="#projects">Projects</a>
+    <a class="nav-link" href="#contact">Contact</a>
   </nav>
 
   <section id="home">
-    <h1 class="name" id="nm" aria-label="Venkata Lohith"></h1>
-    <div class="role"><span id="ty"></span><span class="c"></span></div>
-    <div class="btns">
-      <a class="btn f mag" href="#projects">View Projects</a>
-      <a class="btn mag" href="#contact">Get in touch</a>
+    <canvas id="hero-net" aria-hidden="true"></canvas>
+    <div class="hero-radial" aria-hidden="true"></div>
+
+    <div class="hero-core">
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Available for Summer &#39;27 Internships &amp; Hackathons</span>
+      </div>
+
+      <div class="hero-shell">
+        <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="prompt-cmd">~/portfolio</span>
+        <span>whoami --verbose</span>
+      </div>
+
+      <h1 class="name" id="nm" aria-label="Venkata Lohith"></h1>
+
+      <p class="hero-hook">
+        CS undergrad building fast web apps, intelligent agentic tools, and embedded prototypes.
+      </p>
+
+      <div class="role" aria-live="polite">
+        <em>&gt;</em><span id="ty">Frontend &amp; UI Engineer</span><span class="c" aria-hidden="true"></span>
+      </div>
+
+      <div class="btns">
+        <a class="btn f mag" href="#projects">View Projects</a>
+        <a class="btn mag" href="#contact">Get in touch</a>
+      </div>
+
+      <div class="quick-links" aria-label="Quick links">
+        <a class="icon-pill" href="https://github.com/Heisenberg-AM" target="_blank" rel="noopener noreferrer"
+          aria-label="GitHub profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z">
+            </path>
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <a class="icon-pill" href="https://in.linkedin.com/in/venkata-lohith-1b57a5321" target="_blank"
+          rel="noopener noreferrer" aria-label="LinkedIn profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z">
+            </path>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        <button id="cv-btn" type="button" class="icon-pill" aria-label="Resume or CV PDF preview">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm1 7V3.5L18.5 7H15zm-7 5h8v1.5H8V14zm0 3h8v1.5H8V17zm0-6h5v1.5H8V11z">
+            </path>
+          </svg>
+          <span>Resume / CV</span>
+        </button>
+      </div>
+
+      <p id="cv-note" class="cv-note" role="status" hidden>
+        // CV_Venkata_Lohith.pdf — reach out via Contact below for the direct PDF link.
+      </p>
     </div>
-    <div class="hint">scroll</div>
+
+    <div class="hero-chips" aria-label="Core technologies">
+      <span class="tech-chip chip-1">React</span>
+      <span class="tech-chip chip-2">Python</span>
+      <span class="tech-chip chip-3">C++</span>
+      <span class="tech-chip chip-4">Tailwind</span>
+      <span class="tech-chip chip-5">Ollama</span>
+    </div>
+
+    <div class="proof-ribbon" aria-label="Highlights">
+      <div class="proof-item">
+        <span class="proof-val">50+</span>
+        <span class="proof-lbl">Algorithmic Problems Solved</span>
+      </div>
+      <div class="proof-item">
+        <span class="proof-val">Theme Winner</span>
+        <span class="proof-lbl">Hackathon 2026</span>
+      </div>
+      <div class="proof-item">
+        <span class="proof-val">5+</span>
+        <span class="proof-lbl">Shipped Projects &amp; Prototypes</span>
+      </div>
+    </div>
+
+    <a class="hint" href="#about" aria-label="Scroll down to About">scroll ↓</a>
   </section>
 
   <section id="about">
@@ -40,7 +130,8 @@
     <div class="about">
       <div class="card rv">
         <h3>whoami</h3>
-        <p>Second-year B.Tech CSE student at Amrita Vishwa Vidyapeetham who likes solving problems and building things people can actually use.</p>
+        <p>Second-year B.Tech CSE student at Amrita Vishwa Vidyapeetham who likes solving problems and building things
+          people can actually use.</p>
         <div class="chips">
           <span>Python</span>
           <span>Java</span>
@@ -53,7 +144,7 @@
         <div class="stats">
           <div><b data-n="5">0</b><small>projects</small></div>
           <div><b data-n="2">0</b><small>hackathons</small></div>
-          <div><b data-n="300">0</b><small>CP problems</small></div>
+          <div><b data-n="50">0</b><small>CP problems</small></div>
         </div>
         <p style="margin-top:20px;font-size:13px">Python<span class="bar"><i data-w="70%"></i></span></p>
         <p style="margin-top:10px;font-size:13px">HTML/CSS<span class="bar"><i data-w="70%"></i></span></p>
@@ -136,7 +227,8 @@
     <p>Open to internships, hackathon teams and project ideas.</p>
     <div class="btns">
       <a class="btn f mag" href="#">Email me</a>
-      <a class="btn mag" href="https://in.linkedin.com/in/venkata-lohith-1b57a5321" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="btn mag" href="https://in.linkedin.com/in/venkata-lohith-1b57a5321" target="_blank"
+        rel="noopener noreferrer">LinkedIn</a>
       <a class="btn mag" href="https://github.com/Heisenberg-AM" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </section>
@@ -175,7 +267,8 @@
     function start() {
       $('#boot').classList.add('h');
       document.body.classList.add('live');
-      typeRole();
+      if (RM) typeRole();
+      else setTimeout(typeRole, 1800);
       headers();
     }
 
@@ -200,24 +293,133 @@
     boot();
 
     /* Role typing */
-    const roles = ['B-Tech CSE', 'CP Enthusiast', 'Web Developer'];
-    let r = 0, rc = 0, del = false;
+    const roles = [
+      'Frontend & UI Engineer',
+      'Applied AI & Systems Tinkerer',
+      'Competitive Programmer'
+    ];
+    let r = 0, rc = roles[0].length, del = true;
 
     function typeRole() {
+      const ty = $('#ty');
+      if (!ty) return;
       const w = roles[r];
+      if (RM) {
+        ty.textContent = roles[0];
+        return;
+      }
       rc += del ? -1 : 1;
-      $('#ty').innerHTML = '<em>&gt;</em> ' + w.slice(0, rc);
-      let t = del ? 35 : 80;
-      if (!del && rc === w.length) {
+      ty.textContent = w.slice(0, Math.max(0, rc));
+      let t = del ? 28 : 58;
+      if (!del && rc >= w.length) {
         del = true;
-        t = 1400;
-      } else if (del && rc === 0) {
+        t = 1800;
+      } else if (del && rc <= 0) {
         del = false;
         r = (r + 1) % roles.length;
-        t = 300;
+        t = 320;
       }
-      setTimeout(typeRole, RM ? 9e9 : t);
+      setTimeout(typeRole, t);
     }
+
+    /* CV / Resume quick feedback */
+    const cvBtn = $('#cv-btn'), cvNote = $('#cv-note');
+    if (cvBtn && cvNote) {
+      cvBtn.addEventListener('click', () => {
+        cvNote.hidden = false;
+      });
+    }
+
+    /* Interactive Hero Constellation Canvas */
+    (function () {
+      const canvas = $('#hero-net');
+      const hero = $('#home');
+      if (!canvas || !hero || !canvas.getContext) return;
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0, nodes = [], heroVisible = true;
+      const mouse = { x: -9999, y: -9999, active: false };
+
+      function setup() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const rect = hero.getBoundingClientRect();
+        w = Math.max(320, rect.width);
+        h = Math.max(480, rect.height);
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(60, Math.max(26, Math.floor((w * h) / 22000)));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - .5) * .35,
+          vy: (Math.random() - .5) * .35,
+          r: 1.1 + Math.random() * 1.4
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        for (let i = 0; i < nodes.length; i++) {
+          const n = nodes[i];
+          if (!RM) {
+            n.x += n.vx;
+            n.y += n.vy;
+            if (n.x < 0 || n.x > w) n.vx *= -1;
+            if (n.y < 0 || n.y > h) n.vy *= -1;
+          }
+          const md = mouse.active ? Math.hypot(n.x - mouse.x, n.y - mouse.y) : 9999;
+          const boost = md < 170 ? (1 - md / 170) : 0;
+
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r + boost * 1.1, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(127, 255, 212, ${(.18 + boost * .55).toFixed(3)})`;
+          ctx.fill();
+
+          for (let j = i + 1; j < nodes.length; j++) {
+            const m = nodes[j];
+            const dist = Math.hypot(n.x - m.x, n.y - m.y);
+            if (dist < 125) {
+              const alpha = (1 - dist / 125) * (.1 + boost * .22);
+              ctx.beginPath();
+              ctx.moveTo(n.x, n.y);
+              ctx.lineTo(m.x, m.y);
+              ctx.strokeStyle = `rgba(127, 255, 212, ${alpha.toFixed(3)})`;
+              ctx.lineWidth = .8;
+              ctx.stroke();
+            }
+          }
+
+          if (mouse.active && md < 165) {
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(52, 211, 153, ${((1 - md / 165) * .28).toFixed(3)})`;
+            ctx.lineWidth = .9;
+            ctx.stroke();
+          }
+        }
+        if (!RM && heroVisible) requestAnimationFrame(draw);
+      }
+
+      hero.addEventListener('pointermove', e => {
+        const rect = hero.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+        mouse.active = true;
+      });
+      hero.addEventListener('pointerleave', () => { mouse.active = false; });
+
+      const obs = new IntersectionObserver(es => {
+        const was = heroVisible;
+        heroVisible = es[0].isIntersecting;
+        if (!was && heroVisible && !RM) requestAnimationFrame(draw);
+      }, { threshold: .05 });
+      obs.observe(hero);
+
+      setup();
+      draw();
+      addEventListener('resize', setup);
+    })();
 
     /* Section titles type in on view */
     function headers() {
@@ -262,7 +464,7 @@
     $$('.chips span').forEach((s, i) => s.style.transitionDelay = i * 80 + 'ms');
 
     /* Scroll: progress, nav, timeline fill, active link */
-    const links = $$('nav a'), secs = links.map(a => $(a.getAttribute('href')));
+    const links = $$('nav a.nav-link'), secs = links.map(a => $(a.getAttribute('href')));
 
     function onScroll() {
       const y = scrollY, h = Math.max(1, document.documentElement.scrollHeight - innerHeight);
@@ -325,4 +527,5 @@
     });
   </script>
 </body>
+
 </html>
